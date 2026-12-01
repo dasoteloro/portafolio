@@ -690,5 +690,215 @@ window.CASOS = [
     ]
    }
   ]
+ },
+ {
+  "id": "tres-robles",
+  "nombre": "Tres Robles",
+  "tema": "Facturas PDF a Excel",
+  "sector": "Comercio",
+  "herramienta": "Excel",
+  "resumen": "49 facturas en PDF de 5 proveedores, cada uno con su formato y uno escaneado, pasadas a un solo Excel y verificadas registro por registro contra el documento original: 8 controles por factura y 6 incidencias documentadas antes de entregar.",
+  "vistas": [
+   {
+    "tipo": "origen",
+    "etiqueta": "Los PDF",
+    "k": "Qué llegó",
+    "paginas": [
+     {
+      "nombre": "Lo que llegó",
+      "texto": "49 archivos PDF de 5 proveedores, cada uno con su diseño y su forma de escribir fechas y valores; uno de ellos manda las facturas escaneadas.",
+      "img": "assets/entregables/tres-robles/origen-1.jpg",
+      "hd": "assets/hd/entregables/tres-robles/origen-1.jpg"
+     },
+     {
+      "nombre": "Factura digital",
+      "texto": "Aceros del Llano: el subtotal impreso no da la suma de las líneas. A simple vista no se nota; el control lo detecta.",
+      "img": "assets/entregables/tres-robles/origen-2.jpg",
+      "hd": "assets/hd/entregables/tres-robles/origen-2.jpg"
+     },
+     {
+      "nombre": "Factura de 2 páginas",
+      "texto": "Tornillería La Rueda: las líneas siguen en la segunda página y los totales quedan al final.",
+      "img": "assets/entregables/tres-robles/origen-3.jpg",
+      "hd": "assets/hd/entregables/tres-robles/origen-3.jpg"
+     },
+     {
+      "nombre": "Factura escaneada",
+      "texto": "Maderas Guayacán: escaneo torcido y con una mancha justo sobre la fecha de vencimiento.",
+      "img": "assets/entregables/tres-robles/origen-4.jpg",
+      "hd": "assets/hd/entregables/tres-robles/origen-4.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Descargar los 49 PDF",
+      "url": "descargas/tres-robles/facturas-pdf-origen.zip",
+      "nota": "ZIP · 480 KB",
+      "solid": true,
+      "descarga": true
+     }
+    ]
+   },
+   {
+    "tipo": "excel",
+    "etiqueta": "El Excel",
+    "k": "Qué muestra",
+    "paginas": [
+     {
+      "nombre": "Resumen",
+      "texto": "Lo esencial en una hoja: 49 archivos, 48 facturas, 324 líneas, 43 validadas y 6 con incidencia, por proveedor y por control.",
+      "img": "assets/entregables/tres-robles/excel-1.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-1.jpg"
+     },
+     {
+      "nombre": "Facturas",
+      "texto": "Una fila por factura, con fechas y valores en un solo formato aunque cada proveedor los escriba distinto.",
+      "img": "assets/entregables/tres-robles/excel-2.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-2.jpg"
+     },
+     {
+      "nombre": "Controles",
+      "texto": "8 controles con fórmulas en cada factura: cuadre de líneas, IVA, total, dígito de verificación del NIT, periodo, duplicados, fechas y líneas.",
+      "img": "assets/entregables/tres-robles/excel-3.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-3.jpg"
+     },
+     {
+      "nombre": "Detalle",
+      "texto": "Las 324 líneas de producto, cada una recalculada y comparada con lo que dice el PDF.",
+      "img": "assets/entregables/tres-robles/excel-4.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-4.jpg"
+     },
+     {
+      "nombre": "Archivos",
+      "texto": "Cada PDF recibido y qué pasó con él: ninguno quedó por fuera ni registrado dos veces.",
+      "img": "assets/entregables/tres-robles/excel-5.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-5.jpg"
+     },
+     {
+      "nombre": "Incidencias",
+      "texto": "Lo que no cuadraba, cómo quedó en el Excel y qué sugiero hacer. Nada se corrigió por suposición.",
+      "img": "assets/entregables/tres-robles/excel-6.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-6.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Descargar el Excel",
+      "url": "descargas/tres-robles/facturas-octubre-2026.xlsx",
+      "nota": "XLSX · 62 KB",
+      "solid": true,
+      "descarga": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mezquite",
+  "nombre": "Empaques Mezquite",
+  "tema": "Evaluación NOM-035",
+  "sector": "Manufactura",
+  "herramienta": "Excel",
+  "resumen": "Calificación de la NOM-035 (Guías I y III) para 114 personas de un centro de trabajo de 120: niveles de riesgo por categoría, dominio y área con los rangos oficiales, e informe con la estructura que pide la norma.",
+  "vistas": [
+   {
+    "tipo": "excel",
+    "etiqueta": "El Excel",
+    "k": "Qué muestra",
+    "paginas": [
+     {
+      "nombre": "Resumen",
+      "texto": "Riesgo medio (90,5) para el centro de trabajo, pero 37 personas (32 %) en alto o muy alto. Muestra mínima de la norma: 92; respondieron 114.",
+      "img": "assets/entregables/mezquite/excel-1.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-1.jpg"
+     },
+     {
+      "nombre": "Por área",
+      "texto": "El mapa de calor muestra lo que el promedio esconde: liderazgo en muy alto en Almacén y organización del tiempo en muy alto en Producción.",
+      "img": "assets/entregables/mezquite/excel-2.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-2.jpg"
+     },
+     {
+      "nombre": "Calificación",
+      "texto": "El puntaje de cada ítem según la Tabla 5 de la norma y las sumas por dominio, categoría y total, todo con fórmulas.",
+      "img": "assets/entregables/mezquite/excel-3.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-3.jpg"
+     },
+     {
+      "nombre": "Guía I",
+      "texto": "Quién vivió un acontecimiento traumático severo y quién requiere valoración clínica, con la regla de la Guía I programada.",
+      "img": "assets/entregables/mezquite/excel-4.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-4.jpg"
+     },
+     {
+      "nombre": "Respuestas",
+      "texto": "Las respuestas tal como las marcó cada persona, identificada solo con un folio.",
+      "img": "assets/entregables/mezquite/excel-5.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-5.jpg"
+     },
+     {
+      "nombre": "Parámetros",
+      "texto": "Los 72 ítems, su valor, su agrupación y los rangos de la norma, para que la calificación se pueda auditar.",
+      "img": "assets/entregables/mezquite/excel-6.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-6.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Descargar el Excel",
+      "url": "descargas/mezquite/calificacion-nom-035.xlsx",
+      "nota": "XLSX · 238 KB",
+      "solid": true,
+      "descarga": true
+     }
+    ]
+   },
+   {
+    "tipo": "presentacion",
+    "etiqueta": "Informe",
+    "k": "Hallazgo",
+    "paginas": [
+     {
+      "nombre": "Método",
+      "texto": "Datos del centro de trabajo, objetivo, actividades y método: la estructura que pide el numeral 7.7 de la norma.",
+      "img": "assets/entregables/mezquite/informe-1.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-1.jpg"
+     },
+     {
+      "nombre": "Resultado general",
+      "texto": "Calificación final, distribución de las personas por nivel y resultado por categoría frente a los rangos oficiales.",
+      "img": "assets/entregables/mezquite/informe-2.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-2.jpg"
+     },
+     {
+      "nombre": "Dominios",
+      "texto": "Los diez dominios: jornada, carga de trabajo e interferencia trabajo-familia quedan en nivel medio.",
+      "img": "assets/entregables/mezquite/informe-3.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-3.jpg"
+     },
+     {
+      "nombre": "Por área",
+      "texto": "Almacén es el área más crítica; Producción concentra el riesgo en el tiempo de trabajo.",
+      "img": "assets/entregables/mezquite/informe-4.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-4.jpg"
+     },
+     {
+      "nombre": "Conclusiones y acciones",
+      "texto": "Guía I, conclusiones y un programa de intervención priorizado por área.",
+      "img": "assets/entregables/mezquite/informe-5.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-5.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Informe completo",
+      "url": "descargas/mezquite/informe-nom-035.pdf",
+      "nota": "PDF · 5 páginas",
+      "solid": true,
+      "descarga": false
+     }
+    ]
+   }
+  ]
  }
 ];

@@ -1,7 +1,7 @@
 # Portafolio — Daniel Sotelo Rodríguez
 
-Estadístico · Analista de Datos y Business Intelligence. Cinco casos con **tableros** en Power BI y web,
-**informes de resultados** y **manuales de uso**, que se recorren en el sitio página por página, sin descargar nada.
+Estadístico · Analista de Datos y Business Intelligence. Siete casos con **tableros** en Power BI y web,
+**informes de resultados**, **manuales de uso** y **archivos de Excel validados**, que se recorren en el sitio página por página, sin descargar nada.
 
 🔗 **Sitio:** https://dasoteloro.github.io/portafolio/
 
@@ -12,6 +12,8 @@ Estadístico · Analista de Datos y Business Intelligence. Cinco casos con **tab
 | **Maré Serena** · reservas de un resort | Turismo | Tablero Power BI · manual de uso · documentación técnica |
 | **Óptica Vértice** · estudio CX | Retail | Informe de 103 láminas · tablero web |
 | **Classic Models** · ventas | Ventas B2B | Tablero Power BI · manual de uso |
+| **Tres Robles** · facturas PDF a Excel | Comercio | 49 PDF de origen · Excel con controles de calidad |
+| **Empaques Mezquite** · evaluación NOM-035 | Manufactura | Excel de calificación (Guías I y III) · informe de resultados |
 
 Enlace directo a un caso y entregable: `#<caso>/<tipo>`, por ejemplo
 `https://dasoteloro.github.io/portafolio/#fiduciatrust/presentacion` o `#mare-serena/tecnica`.
