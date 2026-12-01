@@ -877,7 +877,7 @@ window.CASOS = [
      {
       "texto": "Descargar el Excel",
       "url": "descargas/tres-robles/facturas-octubre-2026.xlsx",
-      "nota": "XLSX · 134 KB",
+      "nota": "XLSX · 133 KB",
       "solid": true,
       "descarga": true
      }
@@ -975,7 +975,7 @@ window.CASOS = [
      {
       "texto": "Descargar el Excel",
       "url": "descargas/mezquite/calificacion-nom-035.xlsx",
-      "nota": "XLSX · 324 KB",
+      "nota": "XLSX · 323 KB",
       "solid": true,
       "descarga": true
      }
