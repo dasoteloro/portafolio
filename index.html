@@ -4,13 +4,13 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Daniel Sotelo · Portafolio de análisis de datos y BI</title>
-<meta name="description" content="Siete casos con tableros en Power BI y web, informes de resultados, manuales de uso y archivos de Excel validados. Se recorren aquí mismo, página por página, sin descargar nada." />
+<meta name="description" content="Ocho casos con tableros en Power BI, web y Excel, informes de resultados, manuales de uso y archivos de Excel validados. Se recorren aquí mismo, página por página, sin descargar nada." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Portafolio · Daniel Sotelo" />
 <meta property="og:locale" content="es_CO" />
 <meta property="og:url" content="https://dasoteloro.github.io/portafolio/" />
 <meta property="og:title" content="Daniel Sotelo · Portafolio de análisis de datos y BI" />
-<meta property="og:description" content="Siete casos —marketing, finanzas, turismo, retail, ventas B2B, comercio y manufactura— con tableros en Power BI y web, informes de resultados, manuales y archivos de Excel validados. Se recorren página por página, sin descargar nada." />
+<meta property="og:description" content="Ocho casos —marketing, finanzas, turismo, retail, ventas B2B, comercio, manufactura y alimentos— con tableros en Power BI, web y Excel, informes de resultados, manuales y archivos de Excel validados. Se recorren página por página, sin descargar nada." />
 <meta property="og:image" content="https://dasoteloro.github.io/portafolio/assets/pantallas/tandem/2.jpg" />
 <meta property="og:image:width" content="1600" />
 <meta property="og:image:height" content="900" />
@@ -274,7 +274,7 @@
       <h1>Del dato crudo a la <em>decisión</em>.</h1>
     </div>
     <div>
-      <p class="hero-lead">Siete casos con <b>tableros</b> en Power BI y web, <b>informes de resultados</b>, <b>manuales de uso</b> y <b>archivos de Excel validados</b>. Recórrelos aquí mismo, página por página, sin descargar nada.</p>
+      <p class="hero-lead">Ocho casos con <b>tableros</b> en Power BI, web y Excel, <b>informes de resultados</b>, <b>manuales de uso</b> y <b>archivos de Excel validados</b>. Recórrelos aquí mismo, página por página, sin descargar nada.</p>
       <div class="hero-meta">
         <a href="https://www.linkedin.com/in/daniel-sotelo-rodriguez" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17V9.99H6.02V17h2.32zM7.18 8.9a1.35 1.35 0 1 0 0-2.7 1.35 1.35 0 0 0 0 2.7zM18 17v-3.86c0-2.06-.44-3.65-2.850-3.65-1.16 0-1.94.64-2.26 1.240h-.03V9.99H10.6V17h2.32v-3.47c0-.92.17-1.8 1.3-1.8 1.12 0 1.14 1.05 1.14 1.860V17H18z"/></svg>LinkedIn</a>
         <a href="mailto:dasoteloro@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>dasoteloro@gmail.com</a>
@@ -384,12 +384,13 @@
     presentacion: '<path d="M2 4h20v12H2zM12 16v4M8 20h8"/>',
     manual: '<path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3zM18 20h2V7M8 9h6M8 13h6"/>',
     tecnica: '<path d="m8 6-6 6 6 6M16 6l6 6-6 6"/>',
+    'tablero-excel': '<path d="M3 3h18v18H3zM3 9h18M9 21V9"/>',
     nota: '<path d="M6 2h9l5 5v15H6zM14 2v6h6M9 13h7M9 17h7M9 9h2"/>',
     origen: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/>',
     excel: '<path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 9v12"/>'
   };
   function svg(t) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ICON[t] + '</svg>'; }
-  var esDoc = function (v) { return v.tipo !== 'tablero'; };
+  var esDoc = function (v) { return v.tipo !== 'tablero'; };  // 'tablero-excel' se muestra como documento
 
   $('indice').innerHTML = casos.map(function (c, i) {
     var lista = c.vistas.map(function (v) { return v.etiqueta; }).join(' · ');
@@ -467,7 +468,7 @@
 
   // Tarjetas "Qué entrego": abren el visor en un ejemplo de cada tipo
   var TIPOS = [
-    { tipos: ['tablero'], nombre: 'Tableros', desc: 'En Power BI, con modelo estrella y DAX, o en web, un solo archivo que abre en cualquier navegador.', ej: ['mare-serena', 'tablero', 1], img: 'assets/pantallas/mare-serena/2.jpg' },
+    { tipos: ['tablero', 'tablero-excel'], nombre: 'Tableros', desc: 'En Power BI, con modelo estrella y DAX; en web, un solo archivo que abre en cualquier navegador; o en Excel, para equipos que lo actualizan solos.', ej: ['mare-serena', 'tablero', 1], img: 'assets/pantallas/mare-serena/2.jpg' },
     { tipos: ['presentacion'], nombre: 'Informes y presentaciones', desc: 'Hallazgos con su porqué, voz del cliente y recomendaciones priorizadas, listos para presentar a la gerencia.', ej: ['tandem', 'presentacion', 2], img: 'assets/entregables/tandem/presentacion-3.jpg', doc: true },
     { tipos: ['manual', 'tecnica'], nombre: 'Manuales y documentación', desc: 'Para que el equipo use el tablero sin depender de quien lo hizo, y para que el modelo se pueda mantener.', ej: ['tandem', 'manual', 2], img: 'assets/entregables/tandem/manual-3.jpg', doc: true },
     { tipos: ['excel', 'origen', 'nota'], nombre: 'Datos en Excel', desc: 'Digitación de documentos con control de calidad y calificación de encuestas, con fórmulas que se pueden auditar.', ej: ['tres-robles', 'excel', 0], img: 'assets/entregables/tres-robles/excel-1.jpg', doc: true }

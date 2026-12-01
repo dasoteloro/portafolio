@@ -1047,5 +1047,103 @@ window.CASOS = [
     ]
    }
   ]
+ },
+ {
+  "id": "la-ceiba",
+  "nombre": "La Ceiba",
+  "tema": "Tablero de ventas",
+  "sector": "Alimentos",
+  "herramienta": "Excel",
+  "resumen": "Tablero de ventas en Excel para una pyme de café con 3 tiendas, venta online y mayoristas: se elige el mes y el canal y se actualizan indicadores, metas, margen, tendencia y una lectura automática. Cada mes basta con pegar la exportación del punto de venta.",
+  "vistas": [
+   {
+    "tipo": "tablero-excel",
+    "etiqueta": "Tablero en Excel",
+    "k": "Qué muestra",
+    "paginas": [
+     {
+      "nombre": "Portada",
+      "texto": "Índice con vínculos a cada hoja, cómo se construyó y cómo actualizarlo cada mes.",
+      "img": "assets/entregables/la-ceiba/excel-1.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/excel-1.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/excel-1.jpg"
+     },
+     {
+      "nombre": "Tablero",
+      "texto": "Octubre de 2026: $ 240,4 M en ventas, 12,3 % más que hace un año y 99 % de la meta; la lectura del mes se escribe sola.",
+      "img": "assets/entregables/la-ceiba/excel-2.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/excel-2.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/excel-2.jpg"
+     },
+     {
+      "nombre": "Filtrado por canal",
+      "texto": "El mismo tablero filtrado por Tienda Cedritos: cae 15,0 % frente al año anterior y cumple el 76 % de su meta.",
+      "img": "assets/entregables/la-ceiba/excel-3.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/excel-3.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/excel-3.jpg"
+     },
+     {
+      "nombre": "Histórico por canal",
+      "texto": "Las ventas de cada canal mes a mes, con el cumplimiento de la meta total.",
+      "img": "assets/entregables/la-ceiba/excel-4.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/excel-4.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/excel-4.jpg"
+     },
+     {
+      "nombre": "Datos",
+      "texto": "La exportación mensual del punto de venta: se pega al final y el tablero la toma sola.",
+      "img": "assets/entregables/la-ceiba/excel-5.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/excel-5.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/excel-5.jpg"
+     },
+     {
+      "nombre": "Cálculos",
+      "texto": "Las tablas auxiliares de las gráficas y de las frases automáticas, a la vista para auditarlas.",
+      "img": "assets/entregables/la-ceiba/excel-6.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/excel-6.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/excel-6.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Descargar el Excel",
+      "url": "descargas/la-ceiba/tablero-de-ventas.xlsx",
+      "nota": "XLSX · 280 KB",
+      "solid": true,
+      "descarga": true
+     }
+    ]
+   },
+   {
+    "tipo": "manual",
+    "etiqueta": "Guía de uso",
+    "k": "Qué explica",
+    "paginas": [
+     {
+      "nombre": "Cómo usarlo",
+      "texto": "Cómo elegir el mes y el canal y qué significa cada indicador, para el equipo comercial.",
+      "img": "assets/entregables/la-ceiba/guia-1.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/guia-1.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/guia-1.jpg"
+     },
+     {
+      "nombre": "Cómo actualizarlo",
+      "texto": "Cómo actualizarlo cada mes en 4 pasos y qué hacer si algo no cuadra.",
+      "img": "assets/entregables/la-ceiba/guia-2.jpg",
+      "hd": "assets/hd/entregables/la-ceiba/guia-2.jpg",
+      "mini": "assets/mini/entregables/la-ceiba/guia-2.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Guía completa",
+      "url": "descargas/la-ceiba/guia-de-uso.pdf",
+      "nota": "PDF · 2 páginas",
+      "solid": true,
+      "descarga": false
+     }
+    ]
+   }
+  ]
  }
 ];
