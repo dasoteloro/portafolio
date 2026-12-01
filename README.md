@@ -1,6 +1,6 @@
 # Portafolio — Daniel Sotelo Rodríguez
 
-Estadístico · Analista de Datos y Business Intelligence. Ocho casos con **tableros** en Power BI, web y Excel,
+Estadístico · Analista de Datos y Business Intelligence. Nueve casos con **tableros** en Power BI, web y Excel,
 **informes de resultados**, **manuales de uso** y **archivos de Excel validados**, que se recorren en el sitio página por página, sin descargar nada.
 
 🔗 **Sitio:** https://dasoteloro.github.io/portafolio/
@@ -15,6 +15,7 @@ Estadístico · Analista de Datos y Business Intelligence. Ocho casos con **tabl
 | **Tres Robles** · facturas PDF a Excel | Comercio | 49 PDF de origen · Excel con controles de calidad |
 | **Empaques Mezquite** · evaluación NOM-035 | Manufactura | Excel de calificación (Guías I y III) · informe de resultados |
 | **La Ceiba** · tablero de ventas | Alimentos | Tablero en Excel con selector de mes y canal · guía de uso y actualización |
+| **Valle Alto** · cuota de mercado | Consumo masivo | Excel de soporte con cuotas, precio y oportunidad · informe de 7 páginas |
 
 Enlace directo a un caso y entregable: `#<caso>/<tipo>`, por ejemplo
 `https://dasoteloro.github.io/portafolio/#fiduciatrust/presentacion` o `#mare-serena/tecnica`.

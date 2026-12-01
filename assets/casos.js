@@ -1145,5 +1145,145 @@ window.CASOS = [
     ]
    }
   ]
+ },
+ {
+  "id": "valle-alto",
+  "nombre": "Valle Alto",
+  "tema": "Cuota de mercado",
+  "sector": "Consumo masivo",
+  "herramienta": "Excel",
+  "resumen": "Cuota de mercado de una marca regional de yogur frente a 5 competidores, con 36 meses de auditoría de ventas en 4 regiones y 2 canales: quién gana y quién pierde, precio relativo, concentración y dónde está la oportunidad de crecer.",
+  "vistas": [
+   {
+    "tipo": "excel",
+    "etiqueta": "El Excel",
+    "k": "Qué muestra",
+    "paginas": [
+     {
+      "nombre": "Portada",
+      "texto": "Índice con vínculos a cada hoja, cómo se construyó el análisis y cómo leerlo.",
+      "img": "assets/entregables/valle-alto/excel-1.jpg",
+      "hd": "assets/hd/entregables/valle-alto/excel-1.jpg",
+      "mini": "assets/mini/entregables/valle-alto/excel-1.jpg"
+     },
+     {
+      "nombre": "Resumen",
+      "texto": "Mercado de $ 472,9 mil millones que crece en pesos pero no en kilos; cuota por marca, cambio en un año, precio relativo y concentración.",
+      "img": "assets/entregables/valle-alto/excel-2.jpg",
+      "hd": "assets/hd/entregables/valle-alto/excel-2.jpg",
+      "mini": "assets/mini/entregables/valle-alto/excel-2.jpg"
+     },
+     {
+      "nombre": "Región y canal",
+      "texto": "Mapas de calor de cuota y cambio por región y canal: Valle Alto ya tiene el 20,4 % en el Valle del Cauca.",
+      "img": "assets/entregables/valle-alto/excel-3.jpg",
+      "hd": "assets/hd/entregables/valle-alto/excel-3.jpg",
+      "mini": "assets/mini/entregables/valle-alto/excel-3.jpg"
+     },
+     {
+      "nombre": "Tendencia",
+      "texto": "La cuota de Valle Alto mes a mes en cada región, móvil de 3 meses.",
+      "img": "assets/entregables/valle-alto/excel-4.jpg",
+      "hd": "assets/hd/entregables/valle-alto/excel-4.jpg",
+      "mini": "assets/mini/entregables/valle-alto/excel-4.jpg"
+     },
+     {
+      "nombre": "Precio y distribución",
+      "texto": "Precio por kilo de cada marca y presencia en tiendas de barrio: Valle Alto está en solo 39 % de las del Eje Cafetero.",
+      "img": "assets/entregables/valle-alto/excel-5.jpg",
+      "hd": "assets/hd/entregables/valle-alto/excel-5.jpg",
+      "mini": "assets/mini/entregables/valle-alto/excel-5.jpg"
+     },
+     {
+      "nombre": "Oportunidad",
+      "texto": "Cuánto podría vender si llega a más tiendas, con metas y factor de prudencia editables.",
+      "img": "assets/entregables/valle-alto/excel-6.jpg",
+      "hd": "assets/hd/entregables/valle-alto/excel-6.jpg",
+      "mini": "assets/mini/entregables/valle-alto/excel-6.jpg"
+     },
+     {
+      "nombre": "Datos",
+      "texto": "El panel de ventas: una fila por mes, región, canal y marca; se actualiza pegando el mes nuevo.",
+      "img": "assets/entregables/valle-alto/excel-7.jpg",
+      "hd": "assets/hd/entregables/valle-alto/excel-7.jpg",
+      "mini": "assets/mini/entregables/valle-alto/excel-7.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Descargar el Excel",
+      "url": "descargas/valle-alto/cuota-de-mercado.xlsx",
+      "nota": "XLSX · 207 KB",
+      "solid": true,
+      "descarga": true
+     }
+    ]
+   },
+   {
+    "tipo": "presentacion",
+    "etiqueta": "Informe",
+    "k": "Hallazgo",
+    "paginas": [
+     {
+      "nombre": "Portada",
+      "texto": "Informe de cuota de mercado para la gerencia de mercadeo.",
+      "img": "assets/entregables/valle-alto/informe-1.jpg",
+      "hd": "assets/hd/entregables/valle-alto/informe-1.jpg",
+      "mini": "assets/mini/entregables/valle-alto/informe-1.jpg"
+     },
+     {
+      "nombre": "Resumen ejecutivo",
+      "texto": "Lo esencial en una página: tamaño del mercado, cuota de Valle Alto, quién gana y quién pierde, y qué hacer primero.",
+      "img": "assets/entregables/valle-alto/informe-2.jpg",
+      "hd": "assets/hd/entregables/valle-alto/informe-2.jpg",
+      "mini": "assets/mini/entregables/valle-alto/informe-2.jpg"
+     },
+     {
+      "nombre": "El mercado",
+      "texto": "El mercado crece 6,5 % en pesos pero cae 0,5 % en kilos; Andesol lidera pero es quien más cuota pierde.",
+      "img": "assets/entregables/valle-alto/informe-3.jpg",
+      "hd": "assets/hd/entregables/valle-alto/informe-3.jpg",
+      "mini": "assets/mini/entregables/valle-alto/informe-3.jpg"
+     },
+     {
+      "nombre": "Región y tendencia",
+      "texto": "Valle Alto crece en el Valle y en el Eje Cafetero; en Antioquia y Bogotá su presencia es testimonial.",
+      "img": "assets/entregables/valle-alto/informe-4.jpg",
+      "hd": "assets/hd/entregables/valle-alto/informe-4.jpg",
+      "mini": "assets/mini/entregables/valle-alto/informe-4.jpg"
+     },
+     {
+      "nombre": "Precio y marcas propias",
+      "texto": "Valle Alto se vende 5 % por debajo del mercado; competir en precio con las marcas propias no es el camino.",
+      "img": "assets/entregables/valle-alto/informe-5.jpg",
+      "hd": "assets/hd/entregables/valle-alto/informe-5.jpg",
+      "mini": "assets/mini/entregables/valle-alto/informe-5.jpg"
+     },
+     {
+      "nombre": "Oportunidad",
+      "texto": "Llevar la distribución del Eje Cafetero del 39 % al 60 % de las tiendas: del orden de $ 880 millones al año.",
+      "img": "assets/entregables/valle-alto/informe-6.jpg",
+      "hd": "assets/hd/entregables/valle-alto/informe-6.jpg",
+      "mini": "assets/mini/entregables/valle-alto/informe-6.jpg"
+     },
+     {
+      "nombre": "Recomendaciones",
+      "texto": "Cinco acciones priorizadas para el próximo año y la nota metodológica.",
+      "img": "assets/entregables/valle-alto/informe-7.jpg",
+      "hd": "assets/hd/entregables/valle-alto/informe-7.jpg",
+      "mini": "assets/mini/entregables/valle-alto/informe-7.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Informe completo",
+      "url": "descargas/valle-alto/informe-cuota-de-mercado.pdf",
+      "nota": "PDF · 7 páginas",
+      "solid": true,
+      "descarga": false
+     }
+    ]
+   }
+  ]
  }
 ];
