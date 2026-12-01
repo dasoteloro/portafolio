@@ -608,7 +608,7 @@
 
   // Enlace directo: #caso/tipo (p. ej. #fiduciatrust/presentacion)
   var h = (location.hash || '').slice(1).split('/'), r = h[0] ? buscar(h[0], h[1]) : null;
-  if (r) { mostrarCaso(r[0], r[1]); } else { mostrarCaso(0, 0, 1); }
+  if (r) { mostrarCaso(r[0], r[1]); } else { mostrarCaso(0, 0, 0); }
   listo = true;
   window.addEventListener('hashchange', function () {
     var h = location.hash.slice(1).split('/'), r = buscar(h[0], h[1]);
