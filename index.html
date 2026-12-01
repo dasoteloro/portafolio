@@ -154,10 +154,19 @@
     .lb-tit span, .lb-pct, .lb-sep, #lb-menos, #lb-mas{display:none}
     .lb-pista{font-size:11.5px}
   }
-  .pestanas{display:flex; gap:2px; overflow-x:auto; padding:0 6px; scrollbar-width:thin; scrollbar-color:var(--line) transparent}
-  .pestana{white-space:nowrap; font-size:14px; color:var(--muted); padding:12px 12px 13px; border-bottom:2px solid transparent; transition:color .2s}
-  .pestana:hover{color:var(--ink)}
-  .pestana[aria-selected="true"]{color:var(--ink); font-weight:600; border-bottom-color:var(--accent)}
+  .pestanas{display:flex; gap:12px; overflow-x:auto; padding:14px 12px 14px; align-items:flex-start; scrollbar-width:thin; scrollbar-color:var(--line) transparent}
+  .pestana{flex:1 1 0; min-width:86px; max-width:124px; display:flex; flex-direction:column; gap:7px; padding:0; border:0; background:none; text-align:left;
+    font-size:12.5px; line-height:1.25; color:var(--muted); cursor:pointer; transition:color .2s}
+  .pestana .th{position:relative; display:block; width:100%; aspect-ratio:16/9; border-radius:7px; overflow:hidden; border:2px solid var(--line);
+    background:#fff; transition:transform .2s, border-color .2s, box-shadow .2s}
+  .pestana .th img{display:block; width:100%; height:100%; object-fit:cover; object-position:left top; opacity:.72; transition:opacity .2s}
+  .pestana .th b{position:absolute; left:5px; top:5px; font:600 10px 'JetBrains Mono',monospace; background:rgba(7,11,16,.78); color:#fff; padding:1px 5px; border-radius:4px}
+  .pestana:hover{color:var(--ink)} .pestana:hover .th{transform:translateY(-3px); border-color:var(--muted)} .pestana:hover .th img{opacity:1}
+  .pestana[aria-selected="true"]{color:var(--ink); font-weight:600}
+  .pestana[aria-selected="true"] .th{border-color:var(--accent); box-shadow:0 0 0 3px rgba(79,147,222,.28)} .pestana[aria-selected="true"] .th img{opacity:1}
+  .pestana:focus-visible{outline:none} .pestana:focus-visible .th{box-shadow:0 0 0 3px var(--accent)}
+  .pestanas .pagina-n{display:none}
+  .lienzo .flecha{opacity:.9}
   .pagina-n{margin-left:auto; align-self:center; padding:0 6px 0 16px; font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--faint); white-space:nowrap}
 
   .pie-visor{display:grid; grid-template-columns:minmax(0,1fr) 270px; gap:28px; padding:22px 4px 0; align-items:start}
@@ -375,6 +384,7 @@
     presentacion: '<path d="M2 4h20v12H2zM12 16v4M8 20h8"/>',
     manual: '<path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3zM18 20h2V7M8 9h6M8 13h6"/>',
     tecnica: '<path d="m8 6-6 6 6 6M16 6l6 6-6 6"/>',
+    nota: '<path d="M6 2h9l5 5v15H6zM14 2v6h6M9 13h7M9 17h7M9 9h2"/>',
     origen: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/>',
     excel: '<path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 9v12"/>'
   };
@@ -414,7 +424,7 @@
     $('vistas').querySelectorAll('.vista').forEach(function (b, j) { b.setAttribute('aria-selected', j === k ? 'true' : 'false'); });
     $('lienzo').classList.toggle('doc', esDoc(v));
     $('pregunta-k').textContent = v.k;
-    $('pestanas').innerHTML = v.paginas.map(function (pg, j) { return '<button class="pestana" role="tab" data-p="' + j + '">' + pg.nombre + '</button>'; }).join('')
+    $('pestanas').innerHTML = v.paginas.map(function (pg, j) { return '<button class="pestana" role="tab" data-p="' + j + '" title="' + pg.nombre + '"><span class="th"><img src="' + (pg.mini || pg.img) + '" alt="" loading="lazy"><b>' + String(j + 1).padStart(2, '0') + '</b></span><span>' + pg.nombre + '</span></button>'; }).join('')
       + '<span class="pagina-n" id="pagina-n"></span>';
     $('acciones').innerHTML = v.acciones.map(boton).join('');
     v.paginas.forEach(function (pg) { new Image().src = pg.img; });
@@ -460,7 +470,7 @@
     { tipos: ['tablero'], nombre: 'Tableros', desc: 'En Power BI, con modelo estrella y DAX, o en web, un solo archivo que abre en cualquier navegador.', ej: ['mare-serena', 'tablero', 1], img: 'assets/pantallas/mare-serena/2.jpg' },
     { tipos: ['presentacion'], nombre: 'Informes y presentaciones', desc: 'Hallazgos con su porqué, voz del cliente y recomendaciones priorizadas, listos para presentar a la gerencia.', ej: ['tandem', 'presentacion', 2], img: 'assets/entregables/tandem/presentacion-3.jpg', doc: true },
     { tipos: ['manual', 'tecnica'], nombre: 'Manuales y documentación', desc: 'Para que el equipo use el tablero sin depender de quien lo hizo, y para que el modelo se pueda mantener.', ej: ['tandem', 'manual', 2], img: 'assets/entregables/tandem/manual-3.jpg', doc: true },
-    { tipos: ['excel', 'origen'], nombre: 'Datos en Excel', desc: 'Digitación de documentos con control de calidad y calificación de encuestas, con fórmulas que se pueden auditar.', ej: ['tres-robles', 'excel', 0], img: 'assets/entregables/tres-robles/excel-1.jpg', doc: true }
+    { tipos: ['excel', 'origen', 'nota'], nombre: 'Datos en Excel', desc: 'Digitación de documentos con control de calidad y calificación de encuestas, con fórmulas que se pueden auditar.', ej: ['tres-robles', 'excel', 0], img: 'assets/entregables/tres-robles/excel-1.jpg', doc: true }
   ];
   TIPOS.forEach(function (t) {
     t.casos = casos.filter(function (c) { return c.vistas.some(function (v) { return t.tipos.indexOf(v.tipo) >= 0; }); }).map(function (c) { return c.nombre; });

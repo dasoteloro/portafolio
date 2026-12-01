@@ -16,49 +16,57 @@ window.CASOS = [
       "nombre": "Inicio",
       "texto": "¿Qué hay en el tablero y cómo va todo en una mirada?",
       "img": "assets/pantallas/tandem/1.jpg",
-      "hd": "assets/hd/pantallas/tandem/1.jpg"
+      "hd": "assets/hd/pantallas/tandem/1.jpg",
+      "mini": "assets/mini/pantallas/tandem/1.jpg"
      },
      {
       "nombre": "Resumen ejecutivo",
       "texto": "¿Cuánto invertimos, cuánto retornó y cómo cambió frente al periodo anterior?",
       "img": "assets/pantallas/tandem/2.jpg",
-      "hd": "assets/hd/pantallas/tandem/2.jpg"
+      "hd": "assets/hd/pantallas/tandem/2.jpg",
+      "mini": "assets/mini/pantallas/tandem/2.jpg"
      },
      {
       "nombre": "Embudo de medios",
       "texto": "¿Dónde se pierde la audiencia entre la impresión y la conversión?",
       "img": "assets/pantallas/tandem/3.jpg",
-      "hd": "assets/hd/pantallas/tandem/3.jpg"
+      "hd": "assets/hd/pantallas/tandem/3.jpg",
+      "mini": "assets/mini/pantallas/tandem/3.jpg"
      },
      {
       "nombre": "Plataformas y campañas",
       "texto": "¿Qué plataforma y qué campaña rinden mejor?",
       "img": "assets/pantallas/tandem/4.jpg",
-      "hd": "assets/hd/pantallas/tandem/4.jpg"
+      "hd": "assets/hd/pantallas/tandem/4.jpg",
+      "mini": "assets/mini/pantallas/tandem/4.jpg"
      },
      {
       "nombre": "Tendencia",
       "texto": "¿Cómo evolucionan la inversión y la eficiencia?",
       "img": "assets/pantallas/tandem/5.jpg",
-      "hd": "assets/hd/pantallas/tandem/5.jpg"
+      "hd": "assets/hd/pantallas/tandem/5.jpg",
+      "mini": "assets/mini/pantallas/tandem/5.jpg"
      },
      {
       "nombre": "Atribución",
       "texto": "¿Cuánto sobrerreportan las plataformas frente a GA4 y dónde?",
       "img": "assets/pantallas/tandem/6.jpg",
-      "hd": "assets/hd/pantallas/tandem/6.jpg"
+      "hd": "assets/hd/pantallas/tandem/6.jpg",
+      "mini": "assets/mini/pantallas/tandem/6.jpg"
      },
      {
       "nombre": "Valor del cliente",
       "texto": "¿Qué calidad de cliente trae cada canal?",
       "img": "assets/pantallas/tandem/7.jpg",
-      "hd": "assets/hd/pantallas/tandem/7.jpg"
+      "hd": "assets/hd/pantallas/tandem/7.jpg",
+      "mini": "assets/mini/pantallas/tandem/7.jpg"
      },
      {
       "nombre": "Detalle",
       "texto": "¿Qué datos hay detrás de cada cifra?",
       "img": "assets/pantallas/tandem/8.jpg",
-      "hd": "assets/hd/pantallas/tandem/8.jpg"
+      "hd": "assets/hd/pantallas/tandem/8.jpg",
+      "mini": "assets/mini/pantallas/tandem/8.jpg"
      }
     ],
     "acciones": [
@@ -80,49 +88,57 @@ window.CASOS = [
       "nombre": "Portada",
       "texto": "Pauta digital: dónde se pierde el retorno y cómo recuperarlo.",
       "img": "assets/entregables/tandem/presentacion-1.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-1.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-1.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-1.jpg"
      },
      {
       "nombre": "El caso",
       "texto": "Tres preguntas de negocio sobre $374,1 M de pauta digital en un trimestre.",
       "img": "assets/entregables/tandem/presentacion-2.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-2.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-2.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-2.jpg"
      },
      {
       "nombre": "Respuesta",
       "texto": "Google trae los mejores clientes, Meta está sobrerreportada y mover el 20 % del presupuesto subiría el ROAS de 14,1x a cerca de 16,2x.",
       "img": "assets/entregables/tandem/presentacion-3.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-3.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-3.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-3.jpg"
      },
      {
       "nombre": "TikTok",
       "texto": "TikTok compra el clic más barato, pero sus clientes valen 6 veces menos y se van 2,6 veces más que el promedio.",
       "img": "assets/entregables/tandem/presentacion-4.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-4.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-4.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-4.jpg"
      },
      {
       "nombre": "Propuesta",
       "texto": "Pausar las dos campañas que casi no venden, bajar TikTok a la mitad y llevar ese dinero a las tres que más retornan.",
       "img": "assets/entregables/tandem/presentacion-5.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-5.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-5.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-5.jpg"
      },
      {
       "nombre": "Escenarios",
       "texto": "Con el mismo presupuesto, el ROAS pasaría de 14,1x a 16,2x en un escenario prudente, y hasta 17,5x si el dinero nuevo rinde como hoy.",
       "img": "assets/entregables/tandem/presentacion-6.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-6.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-6.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-6.jpg"
      },
      {
       "nombre": "Atribución",
       "texto": "Las plataformas se atribuyen 35 % más conversiones de las que confirma GA4; en Meta la diferencia llega a 63 %.",
       "img": "assets/entregables/tandem/presentacion-7.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-7.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-7.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-7.jpg"
      },
      {
       "nombre": "Seguimiento",
       "texto": "El tablero en Power BI permite revisar estas mismas preguntas cada mes, con los datos nuevos.",
       "img": "assets/entregables/tandem/presentacion-8.jpg",
-      "hd": "assets/hd/entregables/tandem/presentacion-8.jpg"
+      "hd": "assets/hd/entregables/tandem/presentacion-8.jpg",
+      "mini": "assets/mini/entregables/tandem/presentacion-8.jpg"
      }
     ],
     "acciones": [
@@ -144,25 +160,29 @@ window.CASOS = [
       "nombre": "Portada",
       "texto": "Manual de uso con la identidad de la marca, para que el equipo use el tablero sin depender de quien lo construyó.",
       "img": "assets/entregables/tandem/manual-1.jpg",
-      "hd": "assets/hd/entregables/tandem/manual-1.jpg"
+      "hd": "assets/hd/entregables/tandem/manual-1.jpg",
+      "mini": "assets/mini/entregables/tandem/manual-1.jpg"
      },
      {
       "nombre": "Cómo usarlo",
       "texto": "Navegación, filtros, comparación de periodos y colores: lo necesario antes de empezar.",
       "img": "assets/entregables/tandem/manual-2.jpg",
-      "hd": "assets/hd/entregables/tandem/manual-2.jpg"
+      "hd": "assets/hd/entregables/tandem/manual-2.jpg",
+      "mini": "assets/mini/entregables/tandem/manual-2.jpg"
      },
      {
       "nombre": "Página por página",
       "texto": "Cada sección explica qué pregunta responde, qué muestra cada visual y un consejo de uso.",
       "img": "assets/entregables/tandem/manual-3.jpg",
-      "hd": "assets/hd/entregables/tandem/manual-3.jpg"
+      "hd": "assets/hd/entregables/tandem/manual-3.jpg",
+      "mini": "assets/mini/entregables/tandem/manual-3.jpg"
      },
      {
       "nombre": "Glosario",
       "texto": "Cada indicador con una fórmula única y documentada, para que todo el equipo lo lea igual.",
       "img": "assets/entregables/tandem/manual-4.jpg",
-      "hd": "assets/hd/entregables/tandem/manual-4.jpg"
+      "hd": "assets/hd/entregables/tandem/manual-4.jpg",
+      "mini": "assets/mini/entregables/tandem/manual-4.jpg"
      }
     ],
     "acciones": [
@@ -194,49 +214,57 @@ window.CASOS = [
       "nombre": "Portada",
       "texto": "Estudio de NPS y experiencia del cliente de una fiduciaria: 790 encuestas, medición 2026 comparada con 2025.",
       "img": "assets/entregables/fiduciatrust/presentacion-1.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-1.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-1.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-1.jpg"
      },
      {
       "nombre": "Resumen ejecutivo",
       "texto": "Lo esencial en una página: recomendación, ventaja competitiva, fortalezas y focos de mejora.",
       "img": "assets/entregables/fiduciatrust/presentacion-2.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-2.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-2.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-2.jpg"
      },
      {
       "nombre": "Evolución NPS",
       "texto": "Evolución del NPS 2025 vs. 2026, con la distribución de promotores, neutros y detractores.",
       "img": "assets/entregables/fiduciatrust/presentacion-3.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-3.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-3.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-3.jpg"
      },
      {
       "nombre": "Voz del cliente",
       "texto": "Las respuestas abiertas, clasificadas en categorías y acompañadas de citas textuales de los clientes.",
       "img": "assets/entregables/fiduciatrust/presentacion-4.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-4.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-4.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-4.jpg"
      },
      {
       "nombre": "Polaridad",
       "texto": "Dónde la percepción está más dividida entre promotores y detractores.",
       "img": "assets/entregables/fiduciatrust/presentacion-5.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-5.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-5.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-5.jpg"
      },
      {
       "nombre": "Gestor",
       "texto": "Satisfacción con el gestor fiduciario por línea de negocio, en un mapa de calor.",
       "img": "assets/entregables/fiduciatrust/presentacion-6.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-6.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-6.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-6.jpg"
      },
      {
       "nombre": "Portal web",
       "texto": "Adopción del portal web: del 54 % en 2025 al 71 % en 2026.",
       "img": "assets/entregables/fiduciatrust/presentacion-7.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-7.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-7.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-7.jpg"
      },
      {
       "nombre": "Plan de acción",
       "texto": "Dónde concentrar la gestión: qué sostener, qué priorizar y qué vigilar.",
       "img": "assets/entregables/fiduciatrust/presentacion-8.jpg",
-      "hd": "assets/hd/entregables/fiduciatrust/presentacion-8.jpg"
+      "hd": "assets/hd/entregables/fiduciatrust/presentacion-8.jpg",
+      "mini": "assets/mini/entregables/fiduciatrust/presentacion-8.jpg"
      }
     ],
     "acciones": [
@@ -258,37 +286,43 @@ window.CASOS = [
       "nombre": "Menú",
       "texto": "¿Qué mide el estudio y por dónde empezar a leerlo?",
       "img": "assets/pantallas/fiduciatrust/1.jpg",
-      "hd": "assets/hd/pantallas/fiduciatrust/1.jpg"
+      "hd": "assets/hd/pantallas/fiduciatrust/1.jpg",
+      "mini": "assets/mini/pantallas/fiduciatrust/1.jpg"
      },
      {
       "nombre": "Recomendación",
       "texto": "¿Qué tan dispuestos están los clientes a recomendar la fiduciaria?",
       "img": "assets/pantallas/fiduciatrust/2.jpg",
-      "hd": "assets/hd/pantallas/fiduciatrust/2.jpg"
+      "hd": "assets/hd/pantallas/fiduciatrust/2.jpg",
+      "mini": "assets/mini/pantallas/fiduciatrust/2.jpg"
      },
      {
       "nombre": "Gestión del negocio",
       "texto": "¿Cómo califican la gestión del negocio fiduciario?",
       "img": "assets/pantallas/fiduciatrust/3.jpg",
-      "hd": "assets/hd/pantallas/fiduciatrust/3.jpg"
+      "hd": "assets/hd/pantallas/fiduciatrust/3.jpg",
+      "mini": "assets/mini/pantallas/fiduciatrust/3.jpg"
      },
      {
       "nombre": "Portal web y app",
       "texto": "¿Qué tan bien funcionan los canales digitales?",
       "img": "assets/pantallas/fiduciatrust/4.jpg",
-      "hd": "assets/hd/pantallas/fiduciatrust/4.jpg"
+      "hd": "assets/hd/pantallas/fiduciatrust/4.jpg",
+      "mini": "assets/mini/pantallas/fiduciatrust/4.jpg"
      },
      {
       "nombre": "Competitivo",
       "texto": "¿Cómo nos comparan frente a la competencia?",
       "img": "assets/pantallas/fiduciatrust/5.jpg",
-      "hd": "assets/hd/pantallas/fiduciatrust/5.jpg"
+      "hd": "assets/hd/pantallas/fiduciatrust/5.jpg",
+      "mini": "assets/mini/pantallas/fiduciatrust/5.jpg"
      },
      {
       "nombre": "Promesa de valor",
       "texto": "¿Se cumple lo que la marca promete?",
       "img": "assets/pantallas/fiduciatrust/6.jpg",
-      "hd": "assets/hd/pantallas/fiduciatrust/6.jpg"
+      "hd": "assets/hd/pantallas/fiduciatrust/6.jpg",
+      "mini": "assets/mini/pantallas/fiduciatrust/6.jpg"
      }
     ],
     "acciones": [
@@ -320,43 +354,50 @@ window.CASOS = [
       "nombre": "Inicio",
       "texto": "¿Cómo va el resort en una mirada?",
       "img": "assets/pantallas/mare-serena/1.jpg",
-      "hd": "assets/hd/pantallas/mare-serena/1.jpg"
+      "hd": "assets/hd/pantallas/mare-serena/1.jpg",
+      "mini": "assets/mini/pantallas/mare-serena/1.jpg"
      },
      {
       "nombre": "Resumen",
       "texto": "¿Cuánto se vendió, a qué tarifa y cómo cambió frente al año anterior?",
       "img": "assets/pantallas/mare-serena/2.jpg",
-      "hd": "assets/hd/pantallas/mare-serena/2.jpg"
+      "hd": "assets/hd/pantallas/mare-serena/2.jpg",
+      "mini": "assets/mini/pantallas/mare-serena/2.jpg"
      },
      {
       "nombre": "Demanda",
       "texto": "¿Cuándo llegan, con cuánta anticipación reservan y cuánto se quedan?",
       "img": "assets/pantallas/mare-serena/3.jpg",
-      "hd": "assets/hd/pantallas/mare-serena/3.jpg"
+      "hd": "assets/hd/pantallas/mare-serena/3.jpg",
+      "mini": "assets/mini/pantallas/mare-serena/3.jpg"
      },
      {
       "nombre": "Cancelaciones",
       "texto": "¿Quién cancela, con cuánta antelación y cuánto ingreso se pierde?",
       "img": "assets/pantallas/mare-serena/4.jpg",
-      "hd": "assets/hd/pantallas/mare-serena/4.jpg"
+      "hd": "assets/hd/pantallas/mare-serena/4.jpg",
+      "mini": "assets/mini/pantallas/mare-serena/4.jpg"
      },
      {
       "nombre": "Canales",
       "texto": "¿Cuánto dependemos de las agencias y qué segmento rinde mejor?",
       "img": "assets/pantallas/mare-serena/5.jpg",
-      "hd": "assets/hd/pantallas/mare-serena/5.jpg"
+      "hd": "assets/hd/pantallas/mare-serena/5.jpg",
+      "mini": "assets/mini/pantallas/mare-serena/5.jpg"
      },
      {
       "nombre": "Huéspedes",
       "texto": "¿De dónde vienen, con quién viajan y qué piden?",
       "img": "assets/pantallas/mare-serena/6.jpg",
-      "hd": "assets/hd/pantallas/mare-serena/6.jpg"
+      "hd": "assets/hd/pantallas/mare-serena/6.jpg",
+      "mini": "assets/mini/pantallas/mare-serena/6.jpg"
      },
      {
       "nombre": "Detalle",
       "texto": "¿Cuáles son las reservas detrás de las cifras?",
       "img": "assets/pantallas/mare-serena/7.jpg",
-      "hd": "assets/hd/pantallas/mare-serena/7.jpg"
+      "hd": "assets/hd/pantallas/mare-serena/7.jpg",
+      "mini": "assets/mini/pantallas/mare-serena/7.jpg"
      }
     ],
     "acciones": [
@@ -378,25 +419,29 @@ window.CASOS = [
       "nombre": "Portada",
       "texto": "Manual de uso con la identidad de la marca, para que el equipo use el tablero sin depender de quien lo construyó.",
       "img": "assets/entregables/mare-serena/manual-1.jpg",
-      "hd": "assets/hd/entregables/mare-serena/manual-1.jpg"
+      "hd": "assets/hd/entregables/mare-serena/manual-1.jpg",
+      "mini": "assets/mini/entregables/mare-serena/manual-1.jpg"
      },
      {
       "nombre": "Cómo usarlo",
       "texto": "Navegación, filtros, comparación de periodos y colores: lo necesario antes de empezar.",
       "img": "assets/entregables/mare-serena/manual-2.jpg",
-      "hd": "assets/hd/entregables/mare-serena/manual-2.jpg"
+      "hd": "assets/hd/entregables/mare-serena/manual-2.jpg",
+      "mini": "assets/mini/entregables/mare-serena/manual-2.jpg"
      },
      {
       "nombre": "Página por página",
       "texto": "Cada sección explica qué pregunta responde, qué muestra cada visual y un consejo de uso.",
       "img": "assets/entregables/mare-serena/manual-3.jpg",
-      "hd": "assets/hd/entregables/mare-serena/manual-3.jpg"
+      "hd": "assets/hd/entregables/mare-serena/manual-3.jpg",
+      "mini": "assets/mini/entregables/mare-serena/manual-3.jpg"
      },
      {
       "nombre": "Glosario",
       "texto": "Cada indicador con una fórmula única y documentada, para que todo el equipo lo lea igual.",
       "img": "assets/entregables/mare-serena/manual-4.jpg",
-      "hd": "assets/hd/entregables/mare-serena/manual-4.jpg"
+      "hd": "assets/hd/entregables/mare-serena/manual-4.jpg",
+      "mini": "assets/mini/entregables/mare-serena/manual-4.jpg"
      }
     ],
     "acciones": [
@@ -418,25 +463,29 @@ window.CASOS = [
       "nombre": "Portada",
       "texto": "Documentación técnica del modelo, para quien lo mantenga o lo audite.",
       "img": "assets/entregables/mare-serena/tecnica-1.jpg",
-      "hd": "assets/hd/entregables/mare-serena/tecnica-1.jpg"
+      "hd": "assets/hd/entregables/mare-serena/tecnica-1.jpg",
+      "mini": "assets/mini/entregables/mare-serena/tecnica-1.jpg"
      },
      {
       "nombre": "La base",
       "texto": "La base de origen columna por columna: tipo, vacíos y tratamiento de cada campo.",
       "img": "assets/entregables/mare-serena/tecnica-2.jpg",
-      "hd": "assets/hd/entregables/mare-serena/tecnica-2.jpg"
+      "hd": "assets/hd/entregables/mare-serena/tecnica-2.jpg",
+      "mini": "assets/mini/entregables/mare-serena/tecnica-2.jpg"
      },
      {
       "nombre": "Modelo",
       "texto": "El modelo relacional en estrella: tablas, llaves y dirección de los filtros.",
       "img": "assets/entregables/mare-serena/tecnica-3.jpg",
-      "hd": "assets/hd/entregables/mare-serena/tecnica-3.jpg"
+      "hd": "assets/hd/entregables/mare-serena/tecnica-3.jpg",
+      "mini": "assets/mini/entregables/mare-serena/tecnica-3.jpg"
      },
      {
       "nombre": "Medidas DAX",
       "texto": "Cada medida DAX con su definición, verificada contra un cálculo hecho por fuera en Python.",
       "img": "assets/entregables/mare-serena/tecnica-4.jpg",
-      "hd": "assets/hd/entregables/mare-serena/tecnica-4.jpg"
+      "hd": "assets/hd/entregables/mare-serena/tecnica-4.jpg",
+      "mini": "assets/mini/entregables/mare-serena/tecnica-4.jpg"
      }
     ],
     "acciones": [
@@ -468,49 +517,57 @@ window.CASOS = [
       "nombre": "Portada",
       "texto": "Estudio de NPS y experiencia del cliente de una cadena de ópticas, medición 2026 comparada con 2025.",
       "img": "assets/entregables/vertice/presentacion-1.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-1.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-1.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-1.jpg"
      },
      {
       "nombre": "Resumen ejecutivo",
       "texto": "Lo esencial en una página: los hallazgos que ordenan el resto del informe.",
       "img": "assets/entregables/vertice/presentacion-2.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-2.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-2.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-2.jpg"
      },
      {
       "nombre": "Cadena de valor",
       "texto": "Los atributos que deciden la compra: la importancia que declara el cliente contra la calificación que le da a la marca.",
       "img": "assets/entregables/vertice/presentacion-3.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-3.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-3.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-3.jpg"
      },
      {
       "nombre": "Competencia",
       "texto": "Óptica Vértice frente a la óptica de la competencia, atributo por atributo.",
       "img": "assets/entregables/vertice/presentacion-4.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-4.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-4.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-4.jpg"
      },
      {
       "nombre": "Evolución NPS",
       "texto": "Evolución del NPS 2025 vs. 2026.",
       "img": "assets/entregables/vertice/presentacion-5.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-5.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-5.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-5.jpg"
      },
      {
       "nombre": "Voz del cliente",
       "texto": "Las categorías más mencionadas, con las palabras de los propios clientes.",
       "img": "assets/entregables/vertice/presentacion-6.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-6.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-6.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-6.jpg"
      },
      {
       "nombre": "Promesa de valor",
       "texto": "Cómo percibe cada segmento la promesa de valor, en un mapa de calor.",
       "img": "assets/entregables/vertice/presentacion-7.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-7.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-7.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-7.jpg"
      },
      {
       "nombre": "Plan de acción",
       "texto": "Dónde concentrar la gestión: qué sostener y qué priorizar.",
       "img": "assets/entregables/vertice/presentacion-8.jpg",
-      "hd": "assets/hd/entregables/vertice/presentacion-8.jpg"
+      "hd": "assets/hd/entregables/vertice/presentacion-8.jpg",
+      "mini": "assets/mini/entregables/vertice/presentacion-8.jpg"
      }
     ],
     "acciones": [
@@ -532,37 +589,43 @@ window.CASOS = [
       "nombre": "Menú",
       "texto": "¿Qué mide el estudio y por dónde empezar a leerlo?",
       "img": "assets/pantallas/vertice/1.jpg",
-      "hd": "assets/hd/pantallas/vertice/1.jpg"
+      "hd": "assets/hd/pantallas/vertice/1.jpg",
+      "mini": "assets/mini/pantallas/vertice/1.jpg"
      },
      {
       "nombre": "Cadena de valor",
       "texto": "¿Qué atributo conviene mejorar primero?",
       "img": "assets/pantallas/vertice/2.jpg",
-      "hd": "assets/hd/pantallas/vertice/2.jpg"
+      "hd": "assets/hd/pantallas/vertice/2.jpg",
+      "mini": "assets/mini/pantallas/vertice/2.jpg"
      },
      {
       "nombre": "Recomendación",
       "texto": "¿Qué tan leales son los clientes y quién recomienda?",
       "img": "assets/pantallas/vertice/3.jpg",
-      "hd": "assets/hd/pantallas/vertice/3.jpg"
+      "hd": "assets/hd/pantallas/vertice/3.jpg",
+      "mini": "assets/mini/pantallas/vertice/3.jpg"
      },
      {
       "nombre": "Indicadores",
       "texto": "¿Cómo se califica cada momento de la experiencia?",
       "img": "assets/pantallas/vertice/4.jpg",
-      "hd": "assets/hd/pantallas/vertice/4.jpg"
+      "hd": "assets/hd/pantallas/vertice/4.jpg",
+      "mini": "assets/mini/pantallas/vertice/4.jpg"
      },
      {
       "nombre": "Examen visual",
       "texto": "¿Cómo se vive el examen visual y la asesoría?",
       "img": "assets/pantallas/vertice/5.jpg",
-      "hd": "assets/hd/pantallas/vertice/5.jpg"
+      "hd": "assets/hd/pantallas/vertice/5.jpg",
+      "mini": "assets/mini/pantallas/vertice/5.jpg"
      },
      {
       "nombre": "Promesa de marca",
       "texto": "¿Qué emociones despierta la marca y se cumple su promesa?",
       "img": "assets/pantallas/vertice/6.jpg",
-      "hd": "assets/hd/pantallas/vertice/6.jpg"
+      "hd": "assets/hd/pantallas/vertice/6.jpg",
+      "mini": "assets/mini/pantallas/vertice/6.jpg"
      }
     ],
     "acciones": [
@@ -594,49 +657,57 @@ window.CASOS = [
       "nombre": "Inicio",
       "texto": "¿Cómo va el negocio en una mirada?",
       "img": "assets/pantallas/classic-models/1.jpg",
-      "hd": "assets/hd/pantallas/classic-models/1.jpg"
+      "hd": "assets/hd/pantallas/classic-models/1.jpg",
+      "mini": "assets/mini/pantallas/classic-models/1.jpg"
      },
      {
       "nombre": "Resumen",
       "texto": "¿Cuánto vendimos y de dónde viene el crecimiento?",
       "img": "assets/pantallas/classic-models/2.jpg",
-      "hd": "assets/hd/pantallas/classic-models/2.jpg"
+      "hd": "assets/hd/pantallas/classic-models/2.jpg",
+      "mini": "assets/mini/pantallas/classic-models/2.jpg"
      },
      {
       "nombre": "Productos",
       "texto": "¿Qué líneas y productos mueven el negocio?",
       "img": "assets/pantallas/classic-models/3.jpg",
-      "hd": "assets/hd/pantallas/classic-models/3.jpg"
+      "hd": "assets/hd/pantallas/classic-models/3.jpg",
+      "mini": "assets/mini/pantallas/classic-models/3.jpg"
      },
      {
       "nombre": "Clientes",
       "texto": "¿Quiénes compran y qué tan concentrada está la venta?",
       "img": "assets/pantallas/classic-models/4.jpg",
-      "hd": "assets/hd/pantallas/classic-models/4.jpg"
+      "hd": "assets/hd/pantallas/classic-models/4.jpg",
+      "mini": "assets/mini/pantallas/classic-models/4.jpg"
      },
      {
       "nombre": "Mercados",
       "texto": "¿En qué países y territorios vendemos?",
       "img": "assets/pantallas/classic-models/5.jpg",
-      "hd": "assets/hd/pantallas/classic-models/5.jpg"
+      "hd": "assets/hd/pantallas/classic-models/5.jpg",
+      "mini": "assets/mini/pantallas/classic-models/5.jpg"
      },
      {
       "nombre": "Estacionalidad",
       "texto": "¿Cuándo se vende?",
       "img": "assets/pantallas/classic-models/6.jpg",
-      "hd": "assets/hd/pantallas/classic-models/6.jpg"
+      "hd": "assets/hd/pantallas/classic-models/6.jpg",
+      "mini": "assets/mini/pantallas/classic-models/6.jpg"
      },
      {
       "nombre": "Pedidos",
       "texto": "¿Cómo está la operación de pedidos?",
       "img": "assets/pantallas/classic-models/7.jpg",
-      "hd": "assets/hd/pantallas/classic-models/7.jpg"
+      "hd": "assets/hd/pantallas/classic-models/7.jpg",
+      "mini": "assets/mini/pantallas/classic-models/7.jpg"
      },
      {
       "nombre": "Detalle",
       "texto": "¿Qué líneas de pedido hay detrás de las cifras?",
       "img": "assets/pantallas/classic-models/8.jpg",
-      "hd": "assets/hd/pantallas/classic-models/8.jpg"
+      "hd": "assets/hd/pantallas/classic-models/8.jpg",
+      "mini": "assets/mini/pantallas/classic-models/8.jpg"
      }
     ],
     "acciones": [
@@ -658,25 +729,29 @@ window.CASOS = [
       "nombre": "Portada",
       "texto": "Manual de uso con la identidad de la marca, para que el equipo use el tablero sin depender de quien lo construyó.",
       "img": "assets/entregables/classic-models/manual-1.jpg",
-      "hd": "assets/hd/entregables/classic-models/manual-1.jpg"
+      "hd": "assets/hd/entregables/classic-models/manual-1.jpg",
+      "mini": "assets/mini/entregables/classic-models/manual-1.jpg"
      },
      {
       "nombre": "Cómo usarlo",
       "texto": "Navegación, filtros, comparación de periodos y colores: lo necesario antes de empezar.",
       "img": "assets/entregables/classic-models/manual-2.jpg",
-      "hd": "assets/hd/entregables/classic-models/manual-2.jpg"
+      "hd": "assets/hd/entregables/classic-models/manual-2.jpg",
+      "mini": "assets/mini/entregables/classic-models/manual-2.jpg"
      },
      {
       "nombre": "Página por página",
       "texto": "Cada sección explica qué pregunta responde, qué muestra cada visual y un consejo de uso.",
       "img": "assets/entregables/classic-models/manual-3.jpg",
-      "hd": "assets/hd/entregables/classic-models/manual-3.jpg"
+      "hd": "assets/hd/entregables/classic-models/manual-3.jpg",
+      "mini": "assets/mini/entregables/classic-models/manual-3.jpg"
      },
      {
       "nombre": "Glosario",
       "texto": "Cada indicador con una fórmula única y documentada, para que todo el equipo lo lea igual.",
       "img": "assets/entregables/classic-models/manual-4.jpg",
-      "hd": "assets/hd/entregables/classic-models/manual-4.jpg"
+      "hd": "assets/hd/entregables/classic-models/manual-4.jpg",
+      "mini": "assets/mini/entregables/classic-models/manual-4.jpg"
      }
     ],
     "acciones": [
@@ -708,25 +783,29 @@ window.CASOS = [
       "nombre": "Lo que llegó",
       "texto": "49 archivos PDF de 5 proveedores, cada uno con su diseño y su forma de escribir fechas y valores; uno de ellos manda las facturas escaneadas.",
       "img": "assets/entregables/tres-robles/origen-1.jpg",
-      "hd": "assets/hd/entregables/tres-robles/origen-1.jpg"
+      "hd": "assets/hd/entregables/tres-robles/origen-1.jpg",
+      "mini": "assets/mini/entregables/tres-robles/origen-1.jpg"
      },
      {
       "nombre": "Factura digital",
       "texto": "Aceros del Llano: el subtotal impreso no da la suma de las líneas. A simple vista no se nota; el control lo detecta.",
       "img": "assets/entregables/tres-robles/origen-2.jpg",
-      "hd": "assets/hd/entregables/tres-robles/origen-2.jpg"
+      "hd": "assets/hd/entregables/tres-robles/origen-2.jpg",
+      "mini": "assets/mini/entregables/tres-robles/origen-2.jpg"
      },
      {
       "nombre": "Factura de 2 páginas",
       "texto": "Tornillería La Rueda: las líneas siguen en la segunda página y los totales quedan al final.",
       "img": "assets/entregables/tres-robles/origen-3.jpg",
-      "hd": "assets/hd/entregables/tres-robles/origen-3.jpg"
+      "hd": "assets/hd/entregables/tres-robles/origen-3.jpg",
+      "mini": "assets/mini/entregables/tres-robles/origen-3.jpg"
      },
      {
       "nombre": "Factura escaneada",
       "texto": "Maderas Guayacán: escaneo torcido y con una mancha justo sobre la fecha de vencimiento.",
       "img": "assets/entregables/tres-robles/origen-4.jpg",
-      "hd": "assets/hd/entregables/tres-robles/origen-4.jpg"
+      "hd": "assets/hd/entregables/tres-robles/origen-4.jpg",
+      "mini": "assets/mini/entregables/tres-robles/origen-4.jpg"
      }
     ],
     "acciones": [
@@ -745,49 +824,85 @@ window.CASOS = [
     "k": "Qué muestra",
     "paginas": [
      {
+      "nombre": "Portada",
+      "texto": "Índice con vínculos a cada hoja, cómo se construyó el archivo y cómo leerlo.",
+      "img": "assets/entregables/tres-robles/excel-1.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-1.jpg",
+      "mini": "assets/mini/entregables/tres-robles/excel-1.jpg"
+     },
+     {
       "nombre": "Resumen",
       "texto": "Lo esencial en una hoja: 49 archivos, 48 facturas, 324 líneas, 43 validadas y 6 con incidencia, por proveedor y por control.",
-      "img": "assets/entregables/tres-robles/excel-1.jpg",
-      "hd": "assets/hd/entregables/tres-robles/excel-1.jpg"
+      "img": "assets/entregables/tres-robles/excel-2.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-2.jpg",
+      "mini": "assets/mini/entregables/tres-robles/excel-2.jpg"
      },
      {
       "nombre": "Facturas",
       "texto": "Una fila por factura, con fechas y valores en un solo formato aunque cada proveedor los escriba distinto.",
-      "img": "assets/entregables/tres-robles/excel-2.jpg",
-      "hd": "assets/hd/entregables/tres-robles/excel-2.jpg"
+      "img": "assets/entregables/tres-robles/excel-3.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-3.jpg",
+      "mini": "assets/mini/entregables/tres-robles/excel-3.jpg"
      },
      {
       "nombre": "Controles",
       "texto": "8 controles con fórmulas en cada factura: cuadre de líneas, IVA, total, dígito de verificación del NIT, periodo, duplicados, fechas y líneas.",
-      "img": "assets/entregables/tres-robles/excel-3.jpg",
-      "hd": "assets/hd/entregables/tres-robles/excel-3.jpg"
+      "img": "assets/entregables/tres-robles/excel-4.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-4.jpg",
+      "mini": "assets/mini/entregables/tres-robles/excel-4.jpg"
      },
      {
       "nombre": "Detalle",
       "texto": "Las 324 líneas de producto, cada una recalculada y comparada con lo que dice el PDF.",
-      "img": "assets/entregables/tres-robles/excel-4.jpg",
-      "hd": "assets/hd/entregables/tres-robles/excel-4.jpg"
+      "img": "assets/entregables/tres-robles/excel-5.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-5.jpg",
+      "mini": "assets/mini/entregables/tres-robles/excel-5.jpg"
      },
      {
       "nombre": "Archivos",
       "texto": "Cada PDF recibido y qué pasó con él: ninguno quedó por fuera ni registrado dos veces.",
-      "img": "assets/entregables/tres-robles/excel-5.jpg",
-      "hd": "assets/hd/entregables/tres-robles/excel-5.jpg"
+      "img": "assets/entregables/tres-robles/excel-6.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-6.jpg",
+      "mini": "assets/mini/entregables/tres-robles/excel-6.jpg"
      },
      {
       "nombre": "Incidencias",
       "texto": "Lo que no cuadraba, cómo quedó en el Excel y qué sugiero hacer. Nada se corrigió por suposición.",
-      "img": "assets/entregables/tres-robles/excel-6.jpg",
-      "hd": "assets/hd/entregables/tres-robles/excel-6.jpg"
+      "img": "assets/entregables/tres-robles/excel-7.jpg",
+      "hd": "assets/hd/entregables/tres-robles/excel-7.jpg",
+      "mini": "assets/mini/entregables/tres-robles/excel-7.jpg"
      }
     ],
     "acciones": [
      {
       "texto": "Descargar el Excel",
       "url": "descargas/tres-robles/facturas-octubre-2026.xlsx",
-      "nota": "XLSX · 62 KB",
+      "nota": "XLSX · 134 KB",
       "solid": true,
       "descarga": true
+     }
+    ]
+   },
+   {
+    "tipo": "nota",
+    "etiqueta": "Nota de entrega",
+    "k": "Qué dice",
+    "paginas": [
+     {
+      "nombre": "Nota de entrega",
+      "texto": "Una página para cuentas por pagar: el resultado en cifras y los 6 casos que requieren su decisión antes de pagar.",
+      "img": "assets/entregables/tres-robles/nota-1.jpg",
+      "hd": "assets/hd/entregables/tres-robles/nota-1.jpg",
+      "mini": "assets/mini/entregables/tres-robles/nota-1.jpg"
+     }
+    ],
+    "acciones": [
+     {
+      "texto": "Nota de entrega",
+      "url": "descargas/tres-robles/nota-de-entrega.pdf",
+      "nota": "PDF · 1 página",
+      "solid": true,
+      "descarga": false
      }
     ]
    }
@@ -807,47 +922,60 @@ window.CASOS = [
     "k": "Qué muestra",
     "paginas": [
      {
-      "nombre": "Resumen",
-      "texto": "Riesgo medio (90,5) para el centro de trabajo, pero 37 personas (32 %) en alto o muy alto. Muestra mínima de la norma: 92; respondieron 114.",
+      "nombre": "Portada",
+      "texto": "Índice con vínculos a cada hoja, cómo se calificó y cómo leer los colores de riesgo.",
       "img": "assets/entregables/mezquite/excel-1.jpg",
-      "hd": "assets/hd/entregables/mezquite/excel-1.jpg"
+      "hd": "assets/hd/entregables/mezquite/excel-1.jpg",
+      "mini": "assets/mini/entregables/mezquite/excel-1.jpg"
+     },
+     {
+      "nombre": "Resumen",
+      "texto": "Riesgo medio (90,5), pero 37 personas (32 %) en alto o muy alto; resultado por área, categoría y dominio, y Guía I.",
+      "img": "assets/entregables/mezquite/excel-2.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-2.jpg",
+      "mini": "assets/mini/entregables/mezquite/excel-2.jpg"
      },
      {
       "nombre": "Por área",
       "texto": "El mapa de calor muestra lo que el promedio esconde: liderazgo en muy alto en Almacén y organización del tiempo en muy alto en Producción.",
-      "img": "assets/entregables/mezquite/excel-2.jpg",
-      "hd": "assets/hd/entregables/mezquite/excel-2.jpg"
+      "img": "assets/entregables/mezquite/excel-3.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-3.jpg",
+      "mini": "assets/mini/entregables/mezquite/excel-3.jpg"
      },
      {
       "nombre": "Calificación",
-      "texto": "El puntaje de cada ítem según la Tabla 5 de la norma y las sumas por dominio, categoría y total, todo con fórmulas.",
-      "img": "assets/entregables/mezquite/excel-3.jpg",
-      "hd": "assets/hd/entregables/mezquite/excel-3.jpg"
+      "texto": "El puntaje de cada persona por ítem (Tabla 5), dominio, categoría y total, con su nivel; todo con fórmulas.",
+      "img": "assets/entregables/mezquite/excel-4.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-4.jpg",
+      "mini": "assets/mini/entregables/mezquite/excel-4.jpg"
      },
      {
       "nombre": "Guía I",
       "texto": "Quién vivió un acontecimiento traumático severo y quién requiere valoración clínica, con la regla de la Guía I programada.",
-      "img": "assets/entregables/mezquite/excel-4.jpg",
-      "hd": "assets/hd/entregables/mezquite/excel-4.jpg"
+      "img": "assets/entregables/mezquite/excel-5.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-5.jpg",
+      "mini": "assets/mini/entregables/mezquite/excel-5.jpg"
      },
      {
       "nombre": "Respuestas",
       "texto": "Las respuestas tal como las marcó cada persona, identificada solo con un folio.",
-      "img": "assets/entregables/mezquite/excel-5.jpg",
-      "hd": "assets/hd/entregables/mezquite/excel-5.jpg"
+      "img": "assets/entregables/mezquite/excel-6.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-6.jpg",
+      "mini": "assets/mini/entregables/mezquite/excel-6.jpg"
      },
      {
       "nombre": "Parámetros",
-      "texto": "Los 72 ítems, su valor, su agrupación y los rangos de la norma, para que la calificación se pueda auditar.",
-      "img": "assets/entregables/mezquite/excel-6.jpg",
-      "hd": "assets/hd/entregables/mezquite/excel-6.jpg"
+      "texto": "Los 72 ítems, su valor, su agrupación y los rangos oficiales de la norma, para que la calificación se pueda auditar.",
+      "img": "assets/entregables/mezquite/excel-7.jpg",
+      "hd": "assets/hd/entregables/mezquite/excel-7.jpg",
+      "mini": "assets/mini/entregables/mezquite/excel-7.jpg"
      }
     ],
     "acciones": [
      {
       "texto": "Descargar el Excel",
       "url": "descargas/mezquite/calificacion-nom-035.xlsx",
-      "nota": "XLSX · 238 KB",
+      "nota": "XLSX · 324 KB",
       "solid": true,
       "descarga": true
      }
@@ -859,41 +987,60 @@ window.CASOS = [
     "k": "Hallazgo",
     "paginas": [
      {
-      "nombre": "Método",
-      "texto": "Datos del centro de trabajo, objetivo, actividades y método: la estructura que pide el numeral 7.7 de la norma.",
+      "nombre": "Portada",
+      "texto": "Informe de resultados con la estructura del numeral 7.7 de la norma, apartados a) a h).",
       "img": "assets/entregables/mezquite/informe-1.jpg",
-      "hd": "assets/hd/entregables/mezquite/informe-1.jpg"
+      "hd": "assets/hd/entregables/mezquite/informe-1.jpg",
+      "mini": "assets/mini/entregables/mezquite/informe-1.jpg"
+     },
+     {
+      "nombre": "Resumen ejecutivo",
+      "texto": "Riesgo medio para el centro, 37 personas en alto o muy alto y qué hacer primero.",
+      "img": "assets/entregables/mezquite/informe-2.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-2.jpg",
+      "mini": "assets/mini/entregables/mezquite/informe-2.jpg"
+     },
+     {
+      "nombre": "Datos y método",
+      "texto": "Datos del centro de trabajo, objetivo, actividades y método: instrumento, cobertura, calificación y control de calidad.",
+      "img": "assets/entregables/mezquite/informe-3.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-3.jpg",
+      "mini": "assets/mini/entregables/mezquite/informe-3.jpg"
      },
      {
       "nombre": "Resultado general",
-      "texto": "Calificación final, distribución de las personas por nivel y resultado por categoría frente a los rangos oficiales.",
-      "img": "assets/entregables/mezquite/informe-2.jpg",
-      "hd": "assets/hd/entregables/mezquite/informe-2.jpg"
+      "texto": "Personas por nivel de riesgo y resultado por categoría frente a los rangos oficiales.",
+      "img": "assets/entregables/mezquite/informe-4.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-4.jpg",
+      "mini": "assets/mini/entregables/mezquite/informe-4.jpg"
      },
      {
       "nombre": "Dominios",
-      "texto": "Los diez dominios: jornada, carga de trabajo e interferencia trabajo-familia quedan en nivel medio.",
-      "img": "assets/entregables/mezquite/informe-3.jpg",
-      "hd": "assets/hd/entregables/mezquite/informe-3.jpg"
+      "texto": "Los diez dominios: carga de trabajo, jornada e interferencia trabajo-familia en nivel medio.",
+      "img": "assets/entregables/mezquite/informe-5.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-5.jpg",
+      "mini": "assets/mini/entregables/mezquite/informe-5.jpg"
      },
      {
       "nombre": "Por área",
       "texto": "Almacén es el área más crítica; Producción concentra el riesgo en el tiempo de trabajo.",
-      "img": "assets/entregables/mezquite/informe-4.jpg",
-      "hd": "assets/hd/entregables/mezquite/informe-4.jpg"
+      "img": "assets/entregables/mezquite/informe-6.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-6.jpg",
+      "mini": "assets/mini/entregables/mezquite/informe-6.jpg"
      },
      {
       "nombre": "Conclusiones y acciones",
-      "texto": "Guía I, conclusiones y un programa de intervención priorizado por área.",
-      "img": "assets/entregables/mezquite/informe-5.jpg",
-      "hd": "assets/hd/entregables/mezquite/informe-5.jpg"
+      "texto": "Guía I, conclusiones y un programa de intervención priorizado por área, con plazos.",
+      "img": "assets/entregables/mezquite/informe-7.jpg",
+      "hd": "assets/hd/entregables/mezquite/informe-7.jpg",
+      "mini": "assets/mini/entregables/mezquite/informe-7.jpg"
      }
     ],
     "acciones": [
      {
       "texto": "Informe completo",
       "url": "descargas/mezquite/informe-nom-035.pdf",
-      "nota": "PDF · 5 páginas",
+      "nota": "PDF · 7 páginas",
       "solid": true,
       "descarga": false
      }
